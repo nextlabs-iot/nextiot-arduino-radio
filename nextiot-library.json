@@ -1,0 +1,24 @@
+{
+  "key": "nextiot-radio",
+  "name": "NextIoT Radio",
+  "version": "0.6.1",
+  "framework": "arduino",
+  "description": "Radio sensors (ESP-NOW) for NextIoT gateways: frames, per-sensor AES-128-GCM keys, replay protection, records, send slots, the gateway's serial line framing and a self-test. Encryption needs an ESP32; ESP8266 gets the codec. No other library needed.",
+  "platforms": [
+    "esp32",
+    "esp8266"
+  ],
+  "dependencies": [],
+  "compatibility": {
+    "arduino_esp32": ">=3.0",
+    "arduino_esp8266": ">=3.1"
+  },
+  "examples": [
+    {
+      "key": "RadioLink",
+      "title": "Radio sensors (ESP-NOW)",
+      "description": "Check the encrypted ESP-NOW sensor protocol on this board: self-test, MAC and send slot.",
+      "path": "examples/RadioLink"
+    }
+  ]
+}
