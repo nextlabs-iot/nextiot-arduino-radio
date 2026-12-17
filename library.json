@@ -1,6 +1,6 @@
 {
   "name": "NextIoT Radio",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "description": "The encrypted ESP-NOW sensor protocol of NextIoT gateways. Needs no other library.",
   "keywords": [
     "iot",
